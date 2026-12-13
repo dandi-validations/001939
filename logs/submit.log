@@ -1,0 +1,110 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001939/001939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001939/001939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T06:18:52+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T06:18:52+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 001939 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001939 --output ./derivatives bash './code/run.sh' '.' '001939' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001939/draft/dandiset.yaml?versionId=Z9HYxx5dZVx7TpMhORegwzmlG9XRxUxi'"...
+2026-12-13T06:18:52+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001939 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001939/001939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001939/sub-001939/sub-001939_ses-Session1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001939/001939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001939/sub-480nm-2/sub-480nm-2_ses-MEA-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001939/001939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001939/sub-480nm-3/sub-480nm-3_ses-s3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001939/001939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001939/sub-480nm-4/sub-480nm-4_ses-S4_ecephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 4)
+Registered 4 of 4 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001939 (--missing-file-content=stream, -J 8) ===
+2026-12-13 06:19:00,895 [    INFO] Validating 4 files
+2026-12-13 06:19:09,469 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:19:09,519 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:19:09,524 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:19:09,784 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:19:10,198 [    INFO] [1/4] sub-480nm-2/sub-480nm-2_ses-MEA-2_ecephys.nwb: OK
+2026-12-13 06:19:10,318 [    INFO] [2/4] sub-480nm-4/sub-480nm-4_ses-S4_ecephys.nwb: OK
+2026-12-13 06:19:10,346 [    INFO] [3/4] sub-001939/sub-001939_ses-Session1_ecephys.nwb: OK
+2026-12-13 06:19:10,413 [    INFO] [4/4] sub-480nm-3/sub-480nm-3_ses-s3_ecephys.nwb: OK
+2026-12-13 06:19:11,030 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 4
+By severity:
+  INFO: 4
+By validator:
+  dandi: 4
+By standard:
+  DANDI-LAYOUT: 4
+2026-12-13 06:19:11,030 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.18.57Z-4143.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-13 06:19:12,073 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.19.12Z-6070.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001939/001939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001939/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T06:19:14+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 001939 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001939 --output ./derivatives bash './code/run.sh' '.' '001939' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001939/draft/dandiset.yaml?versionId=Z9HYxx5dZVx7TpMhORegwzmlG9XRxUxi'
+Log files location: ./logs/duct_
+Wall Clock Time: 22.131 sec
+Memory Peak Usage (RSS): 1.1 GB
+Memory Average Usage (RSS): 535.8 MB
+Virtual Memory Peak Usage (VSZ): 1.1 TB
+Virtual Memory Average Usage (VSZ): 53.7 GB
+Memory Peak Percentage: 6.30%
+Memory Average Percentage: 2.88%
+CPU Peak Usage: 465.10%
+Average CPU Usage: 254.06%
+
